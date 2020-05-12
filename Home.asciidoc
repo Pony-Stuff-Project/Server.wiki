@@ -1,0 +1,10 @@
+# This is the Wiki
+
+## Table of contents
+* About
+* Start
+* How2
+* Modlist
+* Rules
+* Troubleshooting
+
